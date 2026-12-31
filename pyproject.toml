@@ -9,7 +9,7 @@ description = "Deterministic evaluator for coding-agent attempts"
 readme = "README.md"
 requires-python = ">=3.10"
 authors = [{name = "Ying Chen"}]
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
 classifiers = [
   "Programming Language :: Python :: 3",
   "Topic :: Software Development :: Quality Assurance",

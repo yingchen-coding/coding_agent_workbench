@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/yingchen-coding/coding_agent_workbench/actions/workflows/ci.yml/badge.svg)](https://github.com/yingchen-coding/coding_agent_workbench/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue.svg)](pyproject.toml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-blue.svg)](LICENSE)
 
 ![coding_agent_workbench — should you scale this coding agent?](assets/demo.svg)
 
